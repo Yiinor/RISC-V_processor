@@ -1,0 +1,34 @@
+# Vivado
+**/.cache/
+**/.runs/
+**/.hw/
+**/.sim/
+**/.ip_user_files/
+**/.Xil/
+
+# Logs & temp
+*.log
+*.jou
+*.str
+*.backup.*
+*.backup
+*.tmp
+
+# Reports
+*.rpt
+*.pb
+*.dat
+
+# Binaries
+*.bit
+*.bin
+*.ltx
+
+# Project folders
+tmp/
+vivado_project/
+proj/
+
+# Keep IP core files
+!ip/*.xci
+!ip/*.xcix
