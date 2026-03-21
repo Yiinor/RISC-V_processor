@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../rtl/alu_opcodes_pkg.sv" \
+"../../../../rtl/alu.sv" \
+"../../../../rtl/fulladder.sv" \
+"../../../../rtl/fulladder32.sv" \
+"../../../../rtl/fulladder4.sv" \
+"../../../../rtl/shift_left_logic4.sv" \
+"../../../../rtl/shift_right_ariphmetic.sv" \
+"../../../../rtl/shift_right_logic.sv" \
+"../../../../tb/lab_02.tb_alu.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
